@@ -1,0 +1,4 @@
+Capturas originales compartidas en el chat, seleccionadas y ordenadas por evidencia.
+Los archivos de imagen se conservan en el formato recibido (WebP).
+No se incluyen el NPZ ni los archivos originales de la prueba de la luna porque no están disponibles como archivos independientes. La captura 13 muestra su descarga.
+Antes de publicar, revisar los datos de usuario y servidor visibles en las capturas.
