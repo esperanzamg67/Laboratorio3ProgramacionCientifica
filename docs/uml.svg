@@ -1,0 +1,198 @@
+<svg width="1081pt" height="413pt"
+ viewBox="0.00 0.00 1081.30 412.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 398.4)">
+<title>UML</title>
+<polygon fill="white" stroke="transparent" points="-14.4,14.4 -14.4,-398.4 1066.9,-398.4 1066.9,14.4 -14.4,14.4"/>
+<text text-anchor="middle" x="526.25" y="-361.6" font-family="DejaVu Sans" font-size="23.00">UML · Diagrama de componentes</text>
+<!-- ui -->
+<g id="node1" class="node">
+<title>ui</title>
+<polygon fill="#d8e8f4" stroke="#648197" points="272,-351 0,-351 0,-347 -4,-347 -4,-343 0,-343 0,-302 -4,-302 -4,-298 0,-298 0,-294 272,-294 272,-351"/>
+<polyline fill="none" stroke="#648197" points="0,-347 4,-347 4,-343 0,-343 "/>
+<polyline fill="none" stroke="#648197" points="0,-302 4,-302 4,-298 0,-298 "/>
+<text text-anchor="middle" x="136" y="-332.4" font-family="DejaVu Sans" font-size="12.00">«interfaz»</text>
+<text text-anchor="middle" x="136" y="-319.4" font-family="DejaVu Sans" font-size="12.00">app.py</text>
+<text text-anchor="middle" x="136" y="-306.4" font-family="DejaVu Sans" font-size="12.00">Navegación, carga, resultados, descargas</text>
+</g>
+<!-- app -->
+<g id="node3" class="node">
+<title>app</title>
+<polygon fill="#edf4f8" stroke="#648197" points="441.5,-250 140.5,-250 140.5,-246 136.5,-246 136.5,-242 140.5,-242 140.5,-201 136.5,-201 136.5,-197 140.5,-197 140.5,-193 441.5,-193 441.5,-250"/>
+<polyline fill="none" stroke="#648197" points="140.5,-246 144.5,-246 144.5,-242 140.5,-242 "/>
+<polyline fill="none" stroke="#648197" points="140.5,-201 144.5,-201 144.5,-197 140.5,-197 "/>
+<text text-anchor="middle" x="291" y="-231.4" font-family="DejaVu Sans" font-size="12.00">«servicio»</text>
+<text text-anchor="middle" x="291" y="-218.4" font-family="DejaVu Sans" font-size="12.00">src/aplicacion.py</text>
+<text text-anchor="middle" x="291" y="-205.4" font-family="DejaVu Sans" font-size="12.00">Comprimir, comparar, recomendar, recuperar</text>
+</g>
+<!-- ui&#45;&gt;app -->
+<g id="edge1" class="edge">
+<title>ui&#45;&gt;app</title>
+<path fill="none" stroke="#566e81" stroke-dasharray="5,2" d="M179.18,-293.92C198.58,-281.53 221.58,-266.84 241.66,-254.02"/>
+<polygon fill="#566e81" stroke="#566e81" points="247.79,-250.1 243.58,-256.52 244.84,-251.98 241.89,-253.87 241.89,-253.87 241.89,-253.87 244.84,-251.98 240.19,-251.21 247.79,-250.1 247.79,-250.1"/>
+<text text-anchor="middle" x="227" y="-269.8" font-family="DejaVu Sans" font-size="9.00">usa</text>
+</g>
+<!-- files -->
+<g id="node10" class="node">
+<title>files</title>
+<polygon fill="#f1f1f1" stroke="#648197" points="866.5,-57 863.5,-61 842.5,-61 839.5,-57 715.5,-57 715.5,0 866.5,0 866.5,-57"/>
+<text text-anchor="middle" x="791" y="-38.4" font-family="DejaVu Sans" font-size="12.00">«archivos»</text>
+<text text-anchor="middle" x="791" y="-25.4" font-family="DejaVu Sans" font-size="12.00">datos/ · modelos/</text>
+<text text-anchor="middle" x="791" y="-12.4" font-family="DejaVu Sans" font-size="12.00">resultados/ · graficos/</text>
+</g>
+<!-- ui&#45;&gt;files -->
+<g id="edge2" class="edge">
+<title>ui&#45;&gt;files</title>
+<path fill="none" stroke="#566e81" stroke-dasharray="5,2" d="M120.37,-293.71C95.81,-245.92 55.96,-147.91 107,-92 146.84,-48.35 535.19,-34.82 708.37,-30.94"/>
+<polygon fill="#566e81" stroke="#566e81" points="715.44,-30.79 708.52,-34.09 711.94,-30.86 708.45,-30.94 708.45,-30.94 708.45,-30.94 711.94,-30.86 708.38,-27.79 715.44,-30.79 715.44,-30.79"/>
+<text text-anchor="middle" x="110.5" y="-168.8" font-family="DejaVu Sans" font-size="9.00">lee histórico</text>
+</g>
+<!-- main -->
+<g id="node2" class="node">
+<title>main</title>
+<polygon fill="#d8e8f4" stroke="#648197" points="934,-351 812,-351 812,-347 808,-347 808,-343 812,-343 812,-302 808,-302 808,-298 812,-298 812,-294 934,-294 934,-351"/>
+<polyline fill="none" stroke="#648197" points="812,-347 816,-347 816,-343 812,-343 "/>
+<polyline fill="none" stroke="#648197" points="812,-302 816,-302 816,-298 812,-298 "/>
+<text text-anchor="middle" x="873" y="-332.4" font-family="DejaVu Sans" font-size="12.00">«orquestador»</text>
+<text text-anchor="middle" x="873" y="-319.4" font-family="DejaVu Sans" font-size="12.00">main.py</text>
+<text text-anchor="middle" x="873" y="-306.4" font-family="DejaVu Sans" font-size="12.00">Ejecutar pipeline</text>
+</g>
+<!-- exp -->
+<g id="node4" class="node">
+<title>exp</title>
+<polygon fill="#edf4f8" stroke="#648197" points="773.5,-250 480.5,-250 480.5,-246 476.5,-246 476.5,-242 480.5,-242 480.5,-201 476.5,-201 476.5,-197 480.5,-197 480.5,-193 773.5,-193 773.5,-250"/>
+<polyline fill="none" stroke="#648197" points="480.5,-246 484.5,-246 484.5,-242 480.5,-242 "/>
+<polyline fill="none" stroke="#648197" points="480.5,-201 484.5,-201 484.5,-197 480.5,-197 "/>
+<text text-anchor="middle" x="627" y="-231.4" font-family="DejaVu Sans" font-size="12.00">«servicio»</text>
+<text text-anchor="middle" x="627" y="-218.4" font-family="DejaVu Sans" font-size="12.00">src/experimentacion.py</text>
+<text text-anchor="middle" x="627" y="-205.4" font-family="DejaVu Sans" font-size="12.00">Ejecutar configuraciones y registrar métricas</text>
+</g>
+<!-- main&#45;&gt;exp -->
+<g id="edge3" class="edge">
+<title>main&#45;&gt;exp</title>
+<path fill="none" stroke="#566e81" stroke-dasharray="5,2" d="M811.87,-296.9C778.79,-283.59 737.63,-267.02 702.55,-252.91"/>
+<polygon fill="#566e81" stroke="#566e81" points="695.62,-250.12 703.29,-249.81 698.87,-251.42 702.12,-252.73 702.12,-252.73 702.12,-252.73 698.87,-251.42 700.94,-255.65 695.62,-250.12 695.62,-250.12"/>
+</g>
+<!-- viz -->
+<g id="node5" class="node">
+<title>viz</title>
+<polygon fill="#edf4f8" stroke="#648197" points="1052.5,-250 915.5,-250 915.5,-246 911.5,-246 911.5,-242 915.5,-242 915.5,-201 911.5,-201 911.5,-197 915.5,-197 915.5,-193 1052.5,-193 1052.5,-250"/>
+<polyline fill="none" stroke="#648197" points="915.5,-246 919.5,-246 919.5,-242 915.5,-242 "/>
+<polyline fill="none" stroke="#648197" points="915.5,-201 919.5,-201 919.5,-197 915.5,-197 "/>
+<text text-anchor="middle" x="984" y="-231.4" font-family="DejaVu Sans" font-size="12.00">«servicio»</text>
+<text text-anchor="middle" x="984" y="-218.4" font-family="DejaVu Sans" font-size="12.00">src/visualizacion.py</text>
+<text text-anchor="middle" x="984" y="-205.4" font-family="DejaVu Sans" font-size="12.00">Generar gráficos</text>
+</g>
+<!-- main&#45;&gt;viz -->
+<g id="edge4" class="edge">
+<title>main&#45;&gt;viz</title>
+<path fill="none" stroke="#566e81" stroke-dasharray="5,2" d="M903.92,-293.92C917.4,-281.9 933.3,-267.72 947.37,-255.17"/>
+<polygon fill="#566e81" stroke="#566e81" points="952.86,-250.27 949.73,-257.28 950.25,-252.6 947.64,-254.93 947.64,-254.93 947.64,-254.93 950.25,-252.6 945.54,-252.58 952.86,-250.27 952.86,-250.27"/>
+</g>
+<!-- pre -->
+<g id="node6" class="node">
+<title>pre</title>
+<polygon fill="#edf4f8" stroke="#648197" points="958,-149 788,-149 788,-145 784,-145 784,-141 788,-141 788,-100 784,-100 784,-96 788,-96 788,-92 958,-92 958,-149"/>
+<polyline fill="none" stroke="#648197" points="788,-145 792,-145 792,-141 788,-141 "/>
+<polyline fill="none" stroke="#648197" points="788,-100 792,-100 792,-96 788,-96 "/>
+<text text-anchor="middle" x="873" y="-130.4" font-family="DejaVu Sans" font-size="12.00">«módulo»</text>
+<text text-anchor="middle" x="873" y="-117.4" font-family="DejaVu Sans" font-size="12.00">src/preprocesamiento.py</text>
+<text text-anchor="middle" x="873" y="-104.4" font-family="DejaVu Sans" font-size="12.00">Lectura RGB y guardado</text>
+</g>
+<!-- main&#45;&gt;pre -->
+<g id="edge5" class="edge">
+<title>main&#45;&gt;pre</title>
+<path fill="none" stroke="#566e81" stroke-dasharray="5,2" d="M873,-293.69C873,-257.87 873,-195.58 873,-156.55"/>
+<polygon fill="#566e81" stroke="#566e81" points="873,-149.07 876.15,-156.07 873,-152.57 873,-156.07 873,-156.07 873,-156.07 873,-152.57 869.85,-156.07 873,-149.07 873,-149.07"/>
+</g>
+<!-- pca -->
+<g id="node7" class="node">
+<title>pca</title>
+<polygon fill="#e5e9fd" stroke="#648197" points="277.5,-149 118.5,-149 118.5,-145 114.5,-145 114.5,-141 118.5,-141 118.5,-100 114.5,-100 114.5,-96 118.5,-96 118.5,-92 277.5,-92 277.5,-149"/>
+<polyline fill="none" stroke="#648197" points="118.5,-145 122.5,-145 122.5,-141 118.5,-141 "/>
+<polyline fill="none" stroke="#648197" points="118.5,-100 122.5,-100 122.5,-96 118.5,-96 "/>
+<text text-anchor="middle" x="198" y="-130.4" font-family="DejaVu Sans" font-size="12.00">«módulo»</text>
+<text text-anchor="middle" x="198" y="-117.4" font-family="DejaVu Sans" font-size="12.00">src/compresion_pca.py</text>
+<text text-anchor="middle" x="198" y="-104.4" font-family="DejaVu Sans" font-size="12.00">PCA y reconstrucción</text>
+</g>
+<!-- app&#45;&gt;pca -->
+<g id="edge6" class="edge">
+<title>app&#45;&gt;pca</title>
+<path fill="none" stroke="#566e81" stroke-dasharray="5,2" d="M265.09,-192.92C253.9,-181.01 240.71,-166.97 229.01,-154.51"/>
+<polygon fill="#566e81" stroke="#566e81" points="224.09,-149.27 231.18,-152.22 226.49,-151.82 228.88,-154.37 228.88,-154.37 228.88,-154.37 226.49,-151.82 226.59,-156.53 224.09,-149.27 224.09,-149.27"/>
+</g>
+<!-- formatos -->
+<g id="node8" class="node">
+<title>formatos</title>
+<polygon fill="#ffebd6" stroke="#648197" points="719.5,-149 528.5,-149 528.5,-145 524.5,-145 524.5,-141 528.5,-141 528.5,-100 524.5,-100 524.5,-96 528.5,-96 528.5,-92 719.5,-92 719.5,-149"/>
+<polyline fill="none" stroke="#648197" points="528.5,-145 532.5,-145 532.5,-141 528.5,-141 "/>
+<polyline fill="none" stroke="#648197" points="528.5,-100 532.5,-100 532.5,-96 528.5,-96 "/>
+<text text-anchor="middle" x="624" y="-130.4" font-family="DejaVu Sans" font-size="12.00">«módulo»</text>
+<text text-anchor="middle" x="624" y="-117.4" font-family="DejaVu Sans" font-size="12.00">src/compresion_formatos.py</text>
+<text text-anchor="middle" x="624" y="-104.4" font-family="DejaVu Sans" font-size="12.00">JPEG, WebP, decodificación</text>
+</g>
+<!-- app&#45;&gt;formatos -->
+<g id="edge7" class="edge">
+<title>app&#45;&gt;formatos</title>
+<path fill="none" stroke="#566e81" stroke-dasharray="5,2" d="M383.76,-192.92C427.6,-179.89 479.99,-164.31 524.64,-151.04"/>
+<polygon fill="#566e81" stroke="#566e81" points="531.45,-149.01 525.64,-154.03 528.1,-150.01 524.74,-151.01 524.74,-151.01 524.74,-151.01 528.1,-150.01 523.84,-147.99 531.45,-149.01 531.45,-149.01"/>
+</g>
+<!-- met -->
+<g id="node9" class="node">
+<title>met</title>
+<polygon fill="#dbf1e6" stroke="#648197" points="506,-149 300,-149 300,-145 296,-145 296,-141 300,-141 300,-100 296,-100 296,-96 300,-96 300,-92 506,-92 506,-149"/>
+<polyline fill="none" stroke="#648197" points="300,-145 304,-145 304,-141 300,-141 "/>
+<polyline fill="none" stroke="#648197" points="300,-100 304,-100 304,-96 300,-96 "/>
+<text text-anchor="middle" x="403" y="-130.4" font-family="DejaVu Sans" font-size="12.00">«módulo»</text>
+<text text-anchor="middle" x="403" y="-117.4" font-family="DejaVu Sans" font-size="12.00">src/metricas.py</text>
+<text text-anchor="middle" x="403" y="-104.4" font-family="DejaVu Sans" font-size="12.00">Evaluación de calidad, tamaño</text>
+</g>
+<!-- app&#45;&gt;met -->
+<g id="edge8" class="edge">
+<title>app&#45;&gt;met</title>
+<path fill="none" stroke="#566e81" stroke-dasharray="5,2" d="M322.2,-192.92C335.8,-180.9 351.84,-166.72 366.04,-154.17"/>
+<polygon fill="#566e81" stroke="#566e81" points="371.58,-149.27 368.42,-156.27 368.96,-151.59 366.34,-153.91 366.34,-153.91 366.34,-153.91 368.96,-151.59 364.25,-151.55 371.58,-149.27 371.58,-149.27"/>
+</g>
+<!-- exp&#45;&gt;pre -->
+<g id="edge9" class="edge">
+<title>exp&#45;&gt;pre</title>
+<path fill="none" stroke="#566e81" stroke-dasharray="5,2" d="M725.11,-192.95C740.64,-187.79 756.39,-182.1 771,-176 787.13,-169.27 804.09,-160.81 819.44,-152.58"/>
+<polygon fill="#566e81" stroke="#566e81" points="825.92,-149.08 821.26,-155.18 822.84,-150.74 819.76,-152.41 819.76,-152.41 819.76,-152.41 822.84,-150.74 818.26,-149.64 825.92,-149.08 825.92,-149.08"/>
+</g>
+<!-- exp&#45;&gt;pca -->
+<g id="edge10" class="edge">
+<title>exp&#45;&gt;pca</title>
+<path fill="none" stroke="#566e81" stroke-dasharray="5,2" d="M483.71,-192.99C423.33,-180.68 352.47,-165.27 289,-149 287.62,-148.65 286.23,-148.29 284.83,-147.92"/>
+<polygon fill="#566e81" stroke="#566e81" points="277.79,-146.03 285.37,-144.8 281.17,-146.94 284.55,-147.84 284.55,-147.84 284.55,-147.84 281.17,-146.94 283.74,-150.89 277.79,-146.03 277.79,-146.03"/>
+</g>
+<!-- exp&#45;&gt;formatos -->
+<g id="edge11" class="edge">
+<title>exp&#45;&gt;formatos</title>
+<path fill="none" stroke="#566e81" stroke-dasharray="5,2" d="M626.16,-192.92C625.82,-181.65 625.42,-168.47 625.06,-156.52"/>
+<polygon fill="#566e81" stroke="#566e81" points="624.84,-149.27 628.2,-156.17 624.95,-152.77 625.05,-156.27 625.05,-156.27 625.05,-156.27 624.95,-152.77 621.91,-156.36 624.84,-149.27 624.84,-149.27"/>
+</g>
+<!-- exp&#45;&gt;met -->
+<g id="edge12" class="edge">
+<title>exp&#45;&gt;met</title>
+<path fill="none" stroke="#566e81" stroke-dasharray="5,2" d="M564.6,-192.92C535.84,-180.21 501.61,-165.08 472.07,-152.03"/>
+<polygon fill="#566e81" stroke="#566e81" points="465.45,-149.1 473.13,-149.05 468.65,-150.52 471.85,-151.93 471.85,-151.93 471.85,-151.93 468.65,-150.52 470.58,-154.81 465.45,-149.1 465.45,-149.1"/>
+</g>
+<!-- exp&#45;&gt;files -->
+<g id="edge14" class="edge">
+<title>exp&#45;&gt;files</title>
+<path fill="none" stroke="#566e81" stroke-dasharray="5,2" d="M677.62,-192.98C696.06,-181.2 716.03,-166.18 731,-149 752.84,-123.94 769.02,-89.52 779.04,-64.06"/>
+<polygon fill="#566e81" stroke="#566e81" points="781.58,-57.46 782.01,-65.12 780.32,-60.73 779.07,-63.99 779.07,-63.99 779.07,-63.99 780.32,-60.73 776.13,-62.86 781.58,-57.46 781.58,-57.46"/>
+</g>
+<!-- viz&#45;&gt;files -->
+<g id="edge15" class="edge">
+<title>viz&#45;&gt;files</title>
+<path fill="none" stroke="#566e81" stroke-dasharray="5,2" d="M988.61,-192.74C991.7,-164.32 991.73,-120.41 969,-92 945.79,-62.99 908.2,-47.41 873.53,-39.07"/>
+<polygon fill="#566e81" stroke="#566e81" points="866.64,-37.49 874.17,-35.98 870.05,-38.27 873.47,-39.05 873.47,-39.05 873.47,-39.05 870.05,-38.27 872.76,-42.12 866.64,-37.49 866.64,-37.49"/>
+</g>
+<!-- pre&#45;&gt;files -->
+<g id="edge13" class="edge">
+<title>pre&#45;&gt;files</title>
+<path fill="none" stroke="#566e81" stroke-dasharray="5,2" d="M847.5,-91.52C839.09,-82.29 829.66,-71.94 820.95,-62.38"/>
+<polygon fill="#566e81" stroke="#566e81" points="816.2,-57.16 823.24,-60.21 818.56,-59.74 820.91,-62.33 820.91,-62.33 820.91,-62.33 818.56,-59.74 818.58,-64.45 816.2,-57.16 816.2,-57.16"/>
+</g>
+</g>
+</svg>
