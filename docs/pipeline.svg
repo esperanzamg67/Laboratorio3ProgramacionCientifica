@@ -1,0 +1,193 @@
+<svg width="642pt" height="525pt"
+ viewBox="0.00 0.00 642.30 524.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 510.4)">
+<title>Pipeline</title>
+<polygon fill="white" stroke="transparent" points="-14.4,14.4 -14.4,-510.4 627.9,-510.4 627.9,14.4 -14.4,14.4"/>
+<text text-anchor="middle" x="306.75" y="-473.6" font-family="DejaVu Sans" font-size="23.00">Pipeline experimental e interactivo</text>
+<!-- a -->
+<g id="node1" class="node">
+<title>a</title>
+<path fill="#d8e8f4" stroke="#638098" d="M444,-463C444,-463 212,-463 212,-463 206,-463 200,-457 200,-451 200,-451 200,-433 200,-433 200,-427 206,-421 212,-421 212,-421 444,-421 444,-421 450,-421 456,-427 456,-433 456,-433 456,-451 456,-451 456,-457 450,-463 444,-463"/>
+<text text-anchor="middle" x="328" y="-445.4" font-family="DejaVu Sans" font-size="12.00">Entrada</text>
+<text text-anchor="middle" x="328" y="-432.4" font-family="DejaVu Sans" font-size="12.00">8 PNG del dataset / imagen del usuario</text>
+</g>
+<!-- b -->
+<g id="node2" class="node">
+<title>b</title>
+<path fill="#eef5f8" stroke="#638098" d="M474.5,-395C474.5,-395 181.5,-395 181.5,-395 175.5,-395 169.5,-389 169.5,-383 169.5,-383 169.5,-365 169.5,-365 169.5,-359 175.5,-353 181.5,-353 181.5,-353 474.5,-353 474.5,-353 480.5,-353 486.5,-359 486.5,-365 486.5,-365 486.5,-383 486.5,-383 486.5,-389 480.5,-395 474.5,-395"/>
+<text text-anchor="middle" x="328" y="-377.4" font-family="DejaVu Sans" font-size="12.00">Preprocesamiento</text>
+<text text-anchor="middle" x="328" y="-364.4" font-family="DejaVu Sans" font-size="12.00">Lectura, conversión RGB, matriz uint8 H × W × 3</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="edge1" class="edge">
+<title>a&#45;&gt;b</title>
+<path fill="none" stroke="#526b7b" d="M328,-420.84C328,-414.95 328,-408.42 328,-402.18"/>
+<polygon fill="#526b7b" stroke="#526b7b" points="330.45,-402.04 328,-395.04 325.55,-402.04 330.45,-402.04"/>
+</g>
+<!-- p -->
+<g id="node3" class="node">
+<title>p</title>
+<path fill="#e5e9fd" stroke="#638098" d="M208,-327C208,-327 12,-327 12,-327 6,-327 0,-321 0,-315 0,-315 0,-284 0,-284 0,-278 6,-272 12,-272 12,-272 208,-272 208,-272 214,-272 220,-278 220,-284 220,-284 220,-315 220,-315 220,-321 214,-327 208,-327"/>
+<text text-anchor="middle" x="110" y="-309.4" font-family="DejaVu Sans" font-size="12.00">PCA por canal</text>
+<text text-anchor="middle" x="110" y="-296.4" font-family="DejaVu Sans" font-size="12.00">Centrar → SVD → k componentes</text>
+<text text-anchor="middle" x="110" y="-283.4" font-family="DejaVu Sans" font-size="12.00">k = 5, 10, 20, 40, 80</text>
+</g>
+<!-- b&#45;&gt;p -->
+<g id="edge2" class="edge">
+<title>b&#45;&gt;p</title>
+<path fill="none" stroke="#526b7b" d="M267.85,-353C245.85,-345.68 220.5,-337.25 196.64,-329.31"/>
+<polygon fill="#526b7b" stroke="#526b7b" points="197.37,-326.97 189.96,-327.09 195.82,-331.62 197.37,-326.97"/>
+</g>
+<!-- j -->
+<g id="node4" class="node">
+<title>j</title>
+<path fill="#ffebd6" stroke="#638098" d="M404,-320.5C404,-320.5 252,-320.5 252,-320.5 246,-320.5 240,-314.5 240,-308.5 240,-308.5 240,-290.5 240,-290.5 240,-284.5 246,-278.5 252,-278.5 252,-278.5 404,-278.5 404,-278.5 410,-278.5 416,-284.5 416,-290.5 416,-290.5 416,-308.5 416,-308.5 416,-314.5 410,-320.5 404,-320.5"/>
+<text text-anchor="middle" x="328" y="-302.9" font-family="DejaVu Sans" font-size="12.00">JPEG</text>
+<text text-anchor="middle" x="328" y="-289.9" font-family="DejaVu Sans" font-size="12.00">Calidad 20, 40, 60, 80, 95</text>
+</g>
+<!-- b&#45;&gt;j -->
+<g id="edge3" class="edge">
+<title>b&#45;&gt;j</title>
+<path fill="none" stroke="#526b7b" d="M328,-352.8C328,-345.03 328,-336.01 328,-327.68"/>
+<polygon fill="#526b7b" stroke="#526b7b" points="330.45,-327.59 328,-320.59 325.55,-327.59 330.45,-327.59"/>
+</g>
+<!-- w -->
+<g id="node5" class="node">
+<title>w</title>
+<path fill="#dbf1e6" stroke="#638098" d="M600,-320.5C600,-320.5 448,-320.5 448,-320.5 442,-320.5 436,-314.5 436,-308.5 436,-308.5 436,-290.5 436,-290.5 436,-284.5 442,-278.5 448,-278.5 448,-278.5 600,-278.5 600,-278.5 606,-278.5 612,-284.5 612,-290.5 612,-290.5 612,-308.5 612,-308.5 612,-314.5 606,-320.5 600,-320.5"/>
+<text text-anchor="middle" x="524" y="-302.9" font-family="DejaVu Sans" font-size="12.00">WebP</text>
+<text text-anchor="middle" x="524" y="-289.9" font-family="DejaVu Sans" font-size="12.00">Calidad 20, 40, 60, 80, 95</text>
+</g>
+<!-- b&#45;&gt;w -->
+<g id="edge4" class="edge">
+<title>b&#45;&gt;w</title>
+<path fill="none" stroke="#526b7b" d="M382.08,-353C407.14,-343.72 437.05,-332.66 462.92,-323.09"/>
+<polygon fill="#526b7b" stroke="#526b7b" points="464.04,-325.29 469.76,-320.56 462.34,-320.69 464.04,-325.29"/>
+</g>
+<!-- npz -->
+<g id="node6" class="node">
+<title>npz</title>
+<path fill="#eef5f8" stroke="#638098" d="M226.5,-246C226.5,-246 39.5,-246 39.5,-246 33.5,-246 27.5,-240 27.5,-234 27.5,-234 27.5,-216 27.5,-216 27.5,-210 33.5,-204 39.5,-204 39.5,-204 226.5,-204 226.5,-204 232.5,-204 238.5,-210 238.5,-216 238.5,-216 238.5,-234 238.5,-234 238.5,-240 232.5,-246 226.5,-246"/>
+<text text-anchor="middle" x="133" y="-228.4" font-family="DejaVu Sans" font-size="12.00">NPZ</text>
+<text text-anchor="middle" x="133" y="-215.4" font-family="DejaVu Sans" font-size="12.00">Z (H × k), V (k × W), media (W)</text>
+</g>
+<!-- p&#45;&gt;npz -->
+<g id="edge5" class="edge">
+<title>p&#45;&gt;npz</title>
+<path fill="none" stroke="#526b7b" d="M118.43,-271.92C120.35,-265.87 122.39,-259.45 124.32,-253.37"/>
+<polygon fill="#526b7b" stroke="#526b7b" points="126.73,-253.86 126.51,-246.45 122.06,-252.38 126.73,-253.86"/>
+</g>
+<!-- jpg -->
+<g id="node7" class="node">
+<title>jpg</title>
+<path fill="#eef5f8" stroke="#638098" d="M361.5,-243C361.5,-243 294.5,-243 294.5,-243 288.5,-243 282.5,-237 282.5,-231 282.5,-231 282.5,-219 282.5,-219 282.5,-213 288.5,-207 294.5,-207 294.5,-207 361.5,-207 361.5,-207 367.5,-207 373.5,-213 373.5,-219 373.5,-219 373.5,-231 373.5,-231 373.5,-237 367.5,-243 361.5,-243"/>
+<text text-anchor="middle" x="328" y="-221.9" font-family="DejaVu Sans" font-size="12.00">Archivo JPG</text>
+</g>
+<!-- j&#45;&gt;jpg -->
+<g id="edge7" class="edge">
+<title>j&#45;&gt;jpg</title>
+<path fill="none" stroke="#526b7b" d="M328,-278.3C328,-269.58 328,-259.29 328,-250.16"/>
+<polygon fill="#526b7b" stroke="#526b7b" points="330.45,-250.14 328,-243.14 325.55,-250.14 330.45,-250.14"/>
+</g>
+<!-- webp -->
+<g id="node8" class="node">
+<title>webp</title>
+<path fill="#eef5f8" stroke="#638098" d="M550,-243C550,-243 470,-243 470,-243 464,-243 458,-237 458,-231 458,-231 458,-219 458,-219 458,-213 464,-207 470,-207 470,-207 550,-207 550,-207 556,-207 562,-213 562,-219 562,-219 562,-231 562,-231 562,-237 556,-243 550,-243"/>
+<text text-anchor="middle" x="510" y="-221.9" font-family="DejaVu Sans" font-size="12.00">Archivo WebP</text>
+</g>
+<!-- w&#45;&gt;webp -->
+<g id="edge9" class="edge">
+<title>w&#45;&gt;webp</title>
+<path fill="none" stroke="#526b7b" d="M520.1,-278.3C518.41,-269.58 516.43,-259.29 514.67,-250.16"/>
+<polygon fill="#526b7b" stroke="#526b7b" points="517.04,-249.55 513.31,-243.14 512.23,-250.48 517.04,-249.55"/>
+</g>
+<!-- rp -->
+<g id="node9" class="node">
+<title>rp</title>
+<path fill="#eef5f8" stroke="#638098" d="M215,-178C215,-178 97,-178 97,-178 91,-178 85,-172 85,-166 85,-166 85,-148 85,-148 85,-142 91,-136 97,-136 97,-136 215,-136 215,-136 221,-136 227,-142 227,-148 227,-148 227,-166 227,-166 227,-172 221,-178 215,-178"/>
+<text text-anchor="middle" x="156" y="-160.4" font-family="DejaVu Sans" font-size="12.00">Reconstrucción PCA</text>
+<text text-anchor="middle" x="156" y="-147.4" font-family="DejaVu Sans" font-size="12.00">ZV + media → RGB</text>
+</g>
+<!-- npz&#45;&gt;rp -->
+<g id="edge6" class="edge">
+<title>npz&#45;&gt;rp</title>
+<path fill="none" stroke="#526b7b" d="M140.03,-203.84C142.12,-197.83 144.45,-191.14 146.67,-184.77"/>
+<polygon fill="#526b7b" stroke="#526b7b" points="149.03,-185.45 149.02,-178.04 144.4,-183.84 149.03,-185.45"/>
+</g>
+<!-- rj -->
+<g id="node10" class="node">
+<title>rj</title>
+<path fill="#eef5f8" stroke="#638098" d="M373.5,-175C373.5,-175 282.5,-175 282.5,-175 276.5,-175 270.5,-169 270.5,-163 270.5,-163 270.5,-151 270.5,-151 270.5,-145 276.5,-139 282.5,-139 282.5,-139 373.5,-139 373.5,-139 379.5,-139 385.5,-145 385.5,-151 385.5,-151 385.5,-163 385.5,-163 385.5,-169 379.5,-175 373.5,-175"/>
+<text text-anchor="middle" x="328" y="-153.9" font-family="DejaVu Sans" font-size="12.00">Decodificar JPG</text>
+</g>
+<!-- jpg&#45;&gt;rj -->
+<g id="edge8" class="edge">
+<title>jpg&#45;&gt;rj</title>
+<path fill="none" stroke="#526b7b" d="M328,-206.66C328,-199.29 328,-190.57 328,-182.55"/>
+<polygon fill="#526b7b" stroke="#526b7b" points="330.45,-182.45 328,-175.45 325.55,-182.45 330.45,-182.45"/>
+</g>
+<!-- rw -->
+<g id="node11" class="node">
+<title>rw</title>
+<path fill="#eef5f8" stroke="#638098" d="M549,-175C549,-175 445,-175 445,-175 439,-175 433,-169 433,-163 433,-163 433,-151 433,-151 433,-145 439,-139 445,-139 445,-139 549,-139 549,-139 555,-139 561,-145 561,-151 561,-151 561,-163 561,-163 561,-169 555,-175 549,-175"/>
+<text text-anchor="middle" x="497" y="-153.9" font-family="DejaVu Sans" font-size="12.00">Decodificar WebP</text>
+</g>
+<!-- webp&#45;&gt;rw -->
+<g id="edge10" class="edge">
+<title>webp&#45;&gt;rw</title>
+<path fill="none" stroke="#526b7b" d="M506.58,-206.66C505.13,-199.29 503.41,-190.57 501.84,-182.55"/>
+<polygon fill="#526b7b" stroke="#526b7b" points="504.19,-181.85 500.44,-175.45 499.39,-182.8 504.19,-181.85"/>
+</g>
+<!-- m -->
+<g id="node12" class="node">
+<title>m</title>
+<path fill="#dcefe9" stroke="#638098" d="M458.5,-110C458.5,-110 197.5,-110 197.5,-110 191.5,-110 185.5,-104 185.5,-98 185.5,-98 185.5,-80 185.5,-80 185.5,-74 191.5,-68 197.5,-68 197.5,-68 458.5,-68 458.5,-68 464.5,-68 470.5,-74 470.5,-80 470.5,-80 470.5,-98 470.5,-98 470.5,-104 464.5,-110 458.5,-110"/>
+<text text-anchor="middle" x="328" y="-92.4" font-family="DejaVu Sans" font-size="12.00">Evaluación contra RGB original</text>
+<text text-anchor="middle" x="328" y="-79.4" font-family="DejaVu Sans" font-size="12.00">MSE · PSNR · SSIM · bytes · ahorro · tiempos</text>
+</g>
+<!-- rp&#45;&gt;m -->
+<g id="edge11" class="edge">
+<title>rp&#45;&gt;m</title>
+<path fill="none" stroke="#526b7b" d="M208.54,-135.84C227.71,-128.48 249.51,-120.12 269.19,-112.56"/>
+<polygon fill="#526b7b" stroke="#526b7b" points="270.12,-114.83 275.78,-110.04 268.37,-110.26 270.12,-114.83"/>
+</g>
+<!-- rj&#45;&gt;m -->
+<g id="edge12" class="edge">
+<title>rj&#45;&gt;m</title>
+<path fill="none" stroke="#526b7b" d="M328,-138.66C328,-132.13 328,-124.53 328,-117.31"/>
+<polygon fill="#526b7b" stroke="#526b7b" points="330.45,-117.27 328,-110.27 325.55,-117.27 330.45,-117.27"/>
+</g>
+<!-- rw&#45;&gt;m -->
+<g id="edge13" class="edge">
+<title>rw&#45;&gt;m</title>
+<path fill="none" stroke="#526b7b" d="M453.04,-138.83C432.56,-130.84 407.93,-121.22 385.96,-112.63"/>
+<polygon fill="#526b7b" stroke="#526b7b" points="386.64,-110.27 379.23,-110.01 384.86,-114.84 386.64,-110.27"/>
+</g>
+<!-- res -->
+<g id="node13" class="node">
+<title>res</title>
+<path fill="#dbe8f4" stroke="#638098" d="M276,-42C276,-42 116,-42 116,-42 110,-42 104,-36 104,-30 104,-30 104,-12 104,-12 104,-6 110,0 116,0 116,0 276,0 276,0 282,0 288,-6 288,-12 288,-12 288,-30 288,-30 288,-36 282,-42 276,-42"/>
+<text text-anchor="middle" x="196" y="-24.4" font-family="DejaVu Sans" font-size="12.00">Estudio histórico (120 filas)</text>
+<text text-anchor="middle" x="196" y="-11.4" font-family="DejaVu Sans" font-size="12.00">CSV · resumen · 6 gráficos</text>
+</g>
+<!-- m&#45;&gt;res -->
+<g id="edge14" class="edge">
+<title>m&#45;&gt;res</title>
+<path fill="none" stroke="#526b7b" d="M287.68,-67.84C273.48,-60.74 257.4,-52.7 242.71,-45.36"/>
+<polygon fill="#526b7b" stroke="#526b7b" points="243.43,-42.98 236.07,-42.04 241.24,-47.36 243.43,-42.98"/>
+</g>
+<!-- app -->
+<g id="node14" class="node">
+<title>app</title>
+<path fill="#dbe8f4" stroke="#638098" d="M601.5,-42C601.5,-42 320.5,-42 320.5,-42 314.5,-42 308.5,-36 308.5,-30 308.5,-30 308.5,-12 308.5,-12 308.5,-6 314.5,0 320.5,0 320.5,0 601.5,0 601.5,0 607.5,0 613.5,-6 613.5,-12 613.5,-12 613.5,-30 613.5,-30 613.5,-36 607.5,-42 601.5,-42"/>
+<text text-anchor="middle" x="461" y="-24.4" font-family="DejaVu Sans" font-size="12.00">Aplicación Streamlit</text>
+<text text-anchor="middle" x="461" y="-11.4" font-family="DejaVu Sans" font-size="12.00">Comparar, recomendar bajo límite y descargar</text>
+</g>
+<!-- m&#45;&gt;app -->
+<g id="edge15" class="edge">
+<title>m&#45;&gt;app</title>
+<path fill="none" stroke="#526b7b" d="M368.63,-67.84C383.07,-60.67 399.43,-52.55 414.33,-45.16"/>
+<polygon fill="#526b7b" stroke="#526b7b" points="415.44,-47.34 420.62,-42.04 413.26,-42.95 415.44,-47.34"/>
+</g>
+</g>
+</svg>

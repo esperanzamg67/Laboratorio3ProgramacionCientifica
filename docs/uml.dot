@@ -1,0 +1,17 @@
+digraph UML {
+ graph [bgcolor="white", pad="0.2", rankdir=TB, nodesep=0.3, ranksep=0.46, fontname="DejaVu Sans", labelloc=t, label="UML · Diagrama de componentes", fontsize=23];
+ node [shape=component, style=filled, color="#648197", fillcolor="#edf4f8", fontname="DejaVu Sans", fontsize=12, margin="0.15,0.12"];
+ edge [style=dashed, arrowhead=vee, color="#566e81", arrowsize=0.7, fontname="DejaVu Sans", fontsize=9];
+ ui [label="«interfaz»\napp.py\nNavegación, carga, resultados, descargas",fillcolor="#d8e8f4"];
+ main [label="«orquestador»\nmain.py\nEjecutar pipeline",fillcolor="#d8e8f4"];
+ app [label="«servicio»\nsrc/aplicacion.py\nComprimir, comparar, recomendar, recuperar"];
+ exp [label="«servicio»\nsrc/experimentacion.py\nEjecutar configuraciones y registrar métricas"];
+ viz [label="«servicio»\nsrc/visualizacion.py\nGenerar gráficos"];
+ pre [label="«módulo»\nsrc/preprocesamiento.py\nLectura RGB y guardado"];
+ pca [label="«módulo»\nsrc/compresion_pca.py\nPCA y reconstrucción",fillcolor="#e5e9fd"];
+ formatos [label="«módulo»\nsrc/compresion_formatos.py\nJPEG, WebP, decodificación",fillcolor="#ffebd6"];
+ met [label="«módulo»\nsrc/metricas.py\nEvaluación de calidad, tamaño",fillcolor="#dbf1e6"];
+ files [shape=folder,label="«archivos»\ndatos/ · modelos/\nresultados/ · graficos/",fillcolor="#f1f1f1"];
+ {rank=same;ui;main} {rank=same;app;exp;viz} {rank=same;pre;pca;formatos;met}
+ ui -> app [label="usa"]; ui -> files [label="lee histórico"]; main -> {pre exp viz}; app -> {pca formatos met}; exp -> {pre pca formatos met}; pre -> files; exp -> files; viz -> files;
+}

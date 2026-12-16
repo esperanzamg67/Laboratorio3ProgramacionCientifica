@@ -1,0 +1,20 @@
+digraph Pipeline {
+ graph [bgcolor="white", pad="0.2", rankdir=TB, nodesep=0.28, ranksep=0.36, fontname="DejaVu Sans", labelloc=t, label="Pipeline experimental e interactivo", fontsize=23];
+ node [shape=box, style="rounded,filled", color="#638098", fillcolor="#eef5f8", fontname="DejaVu Sans", fontsize=12, margin="0.15,0.11"];
+ edge [color="#526b7b", arrowsize=0.7, fontname="DejaVu Sans", fontsize=10];
+ a [label="Entrada\n8 PNG del dataset / imagen del usuario", fillcolor="#d8e8f4"];
+ b [label="Preprocesamiento\nLectura, conversión RGB, matriz uint8 H × W × 3"];
+ p [label="PCA por canal\nCentrar → SVD → k componentes\nk = 5, 10, 20, 40, 80", fillcolor="#e5e9fd"];
+ j [label="JPEG\nCalidad 20, 40, 60, 80, 95", fillcolor="#ffebd6"];
+ w [label="WebP\nCalidad 20, 40, 60, 80, 95", fillcolor="#dbf1e6"];
+ npz [label="NPZ\nZ (H × k), V (k × W), media (W)"];
+ jpg [label="Archivo JPG"];
+ webp [label="Archivo WebP"];
+ rp [label="Reconstrucción PCA\nZV + media → RGB"];
+ rj [label="Decodificar JPG"];
+ rw [label="Decodificar WebP"];
+ m [label="Evaluación contra RGB original\nMSE · PSNR · SSIM · bytes · ahorro · tiempos", fillcolor="#dcefe9"];
+ res [label="Estudio histórico (120 filas)\nCSV · resumen · 6 gráficos", fillcolor="#dbe8f4"];
+ app [label="Aplicación Streamlit\nComparar, recomendar bajo límite y descargar", fillcolor="#dbe8f4"];
+ a -> b; b -> {p j w}; {rank=same;p;j;w} p -> npz -> rp; j -> jpg -> rj; w -> webp -> rw; {rank=same;npz;jpg;webp} {rank=same;rp;rj;rw} {rp rj rw} -> m; m -> {res app}; {rank=same;res;app}
+}
